@@ -1,0 +1,7 @@
+build/
+__pycache__/
+.pytest_cache/
+.DS_Store
+quartus/db/
+quartus/incremental_db/
+quartus/output_files/

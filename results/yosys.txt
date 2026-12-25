@@ -1,0 +1,7 @@
+Yosys 0.72+post, synth_intel_alm -family cyclonev
+decoder, 64 ACS, traceback 64      ALUTs  2398  flip-flops   695  M10K 4  MLAB cells 0
+decoder, 8 ACS, traceback 64       ALUTs  1079  flip-flops  1163  M10K 4  MLAB cells 0
+decoder, 64 ACS, traceback 32      ALUTs  2322  flip-flops   660  M10K 4  MLAB cells 0
+decoder, 64 ACS, 1 soft bit        ALUTs  1877  flip-flops   559  M10K 4  MLAB cells 0
+decoder, 64 ACS, 4 soft bits       ALUTs  2910  flip-flops   827  M10K 4  MLAB cells 0
+board demo, 64 ACS                 ALUTs  3280  flip-flops  1043  M10K 9  MLAB cells 0
